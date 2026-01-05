@@ -1,0 +1,14 @@
+{
+  "name": "informal-workers-platform",
+  "version": "1.0.0",
+  "description": "A digital platform protecting informal workers' rights & welfare",
+  "scripts": {
+    "dev:frontend": "cd frontend && npm run dev",
+    "dev:backend": "cd backend && npm run dev",
+    "install:all": "npm install && cd frontend && npm install && cd ../backend && npm install"
+  },
+  "keywords": ["social-impact", "workers-rights", "welfare"],
+  "author": "",
+  "license": "MIT"
+}
+
